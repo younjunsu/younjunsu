@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.jpg" alt="JunSu Yoon — Database Engineer" width="100%" />
+  <img src=".gitbook/assets/hero-banner.jpg" alt="JunSu Yoon — Database Engineer" width="100%" />
 </div>
 
 <br />
